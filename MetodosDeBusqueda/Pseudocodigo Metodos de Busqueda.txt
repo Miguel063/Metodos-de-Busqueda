@@ -1,0 +1,87 @@
+Algoritmo Busqueda_Secuencial
+	Definir arreglo, valorBuscado, i, n, posición Como Entero;
+	
+	Escribir 'Ingrese el tamaño del arreglo'
+	leer n;
+	
+	Dimensionar arreglo(n);
+	
+	Para i <- 1 hasta n Hacer
+		Escribir 'Ingrese el valor en la posicion ', i;
+		Leer arreglo[i];
+	FinPara
+	
+	Escribir 'Ingrese el valor a buscar: ';
+	Leer  valorBuscado;
+	
+	posicion <- -1;
+
+	Para i <- 1 Hasta n Hacer
+		si arreglo[i] = valorBuscado Entonces
+		posicion <- i;
+		FinSi
+	FinPara
+	si posicion <> -1 Entonces
+		Escribir 'Se ha encontrado un elemento en la posicion ', posicion;
+	SiNo
+		Escribir 'No se ha encontrado un elemento en la posicion ', posicion;
+	FinSi
+FinAlgoritmo
+
+Algoritmo Busqueda_Binaria
+	Definir n, i, j, aux, valorBuscado Como Entero;
+	Definir izq, der, med Como Entero;
+	Definir arreglo Como Entero;
+	Definir encontrado Como Logico;
+	
+	Escribir 'Ingrese el tamaño del arreglo:';
+	Leer n;
+	
+	Dimensionar arreglo(n);
+	
+	Para i <- 1 Hasta n Hacer
+		Escribir 'Ingrese el valor en la posicion ', i;
+		Leer arreglo[i];
+	FinPara
+	
+	Para i <- 1 Hasta n-1 Hacer
+		Para j <- 1 Hasta n-i Hacer
+			Si arreglo[j] > arreglo[j+1] Entonces
+				aux <- arreglo[j];
+				arreglo[j] <- arreglo[j+1];
+				arreglo[j+1] <- aux;
+			FinSi
+		FinPara
+	FinPara
+	
+	Escribir 'Ingrese el valor a buscar:';
+	Leer valorBuscado;
+	
+	izq <- 1;
+	der <- n;
+	encontrado <- Falso;
+	
+	Mientras izq <= der Y encontrado = Falso Hacer
+		
+		med <- Trunc((izq + der) / 2);
+		
+		Si arreglo[med] = valorBuscado Entonces
+			encontrado <- Verdadero;
+		SiNo
+			Si arreglo[med] < valorBuscado Entonces
+				izq <- med + 1;
+			SiNo
+				der <- med - 1;
+			FinSi
+		FinSi
+		
+	FinMientras
+	
+	Si encontrado = Verdadero Entonces
+		Escribir 'Se ha encontrado un elemento en la posicion ', med;
+	SiNo
+		Escribir 'No se ha encontrado un elemento en la posicion ';
+	FinSi
+	
+FinAlgoritmo
+

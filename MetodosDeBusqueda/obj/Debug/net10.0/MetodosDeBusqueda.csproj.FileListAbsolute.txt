@@ -1,0 +1,14 @@
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\bin\Debug\net10.0\MetodosDeBusqueda.exe
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\bin\Debug\net10.0\MetodosDeBusqueda.deps.json
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\bin\Debug\net10.0\MetodosDeBusqueda.runtimeconfig.json
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\bin\Debug\net10.0\MetodosDeBusqueda.dll
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\bin\Debug\net10.0\MetodosDeBusqueda.pdb
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\MetodosDeBusqueda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\MetodosDeBusqueda.AssemblyInfoInputs.cache
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\MetodosDeBusqueda.AssemblyInfo.cs
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\MetodosDeBusqueda.csproj.CoreCompileInputs.cache
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\MetodosDeBusqueda.dll
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\refint\MetodosDeBusqueda.dll
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\MetodosDeBusqueda.pdb
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\MetodosDeBusqueda.genruntimeconfig.cache
+C:\Users\migue\source\repos\MetodosDeBusqueda\MetodosDeBusqueda\obj\Debug\net10.0\ref\MetodosDeBusqueda.dll
